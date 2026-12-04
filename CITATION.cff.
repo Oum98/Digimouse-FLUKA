@@ -1,0 +1,9 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository."
+title: "Digimouse-FLUKA"
+type: software
+authors:
+  - family-names: "Garmouch"
+    given-names: "Oumaima"
+repository-code: "https://github.com/Oum98/Digimouse-FLUKA"
